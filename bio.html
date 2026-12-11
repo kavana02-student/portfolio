@@ -1,45 +1,162 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bio-data</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="js/scripts.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kavana R | Bio-data</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbf3f6;
+    --ink: #3b2a3f;
+    --muted: #7d6a82;
+    --accent: #b5547a;
+    --lavender: #ebe0f6;
+    --mint: #dcefe6;
+    --blush: #f6dbe6;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Nunito Sans", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+  }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 22px; }
+
+  nav { padding: 20px 0; }
+  nav .wrap { display: flex; gap: 22px; justify-content: flex-end; }
+  nav a { text-decoration: none; font-weight: 600; color: var(--ink); }
+  nav a:hover, nav a[aria-current] { color: var(--accent); }
+
+  .hero { padding: 40px 0 56px; }
+  .hero h1 {
+    font-family: "DM Serif Display", Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(3rem, 10vw, 5.6rem);
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+  }
+  .hero p.role { font-size: 1.25rem; margin-top: 14px; color: var(--muted); max-width: 34ch; }
+
+  section { padding: 14px 0 34px; }
+  h2 {
+    font-family: "DM Serif Display", Georgia, serif;
+    font-weight: 400;
+    font-size: 1.9rem;
+    margin-bottom: 14px;
+  }
+  .card { background: var(--card); border-radius: 18px; padding: 26px; }
+  .tint-blush { background: var(--blush); }
+  .tint-lavender { background: var(--lavender); }
+  .tint-mint { background: var(--mint); }
+
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 10px 28px; }
+  dt { font-weight: 700; }
+  dd { color: var(--ink); }
+
+  .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .chips li {
+    list-style: none; background: rgba(255,255,255,0.8);
+    padding: 6px 14px; border-radius: 999px; font-weight: 600;
+  }
+  h3 { font-size: 1.05rem; margin-bottom: 4px; }
+  .note { color: var(--muted); margin-top: 6px; }
+
+  .contact a { word-break: break-word; }
+  footer { padding: 30px 0 50px; color: var(--muted); text-align: center; }
+  @media (max-width: 520px) { dl { grid-template-columns: 1fr; gap: 2px; } dd { margin-bottom: 10px; } }
+</style>
 </head>
 <body>
-    <header>
-        <h1>Bio-data</h1>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="resume.html">Resume</a>
-        </nav>
-    </header>
-    <main>
-</section>
-<section id="Personal-Information">
-    <h2>Personal Information</h2>
-    <p><strong>Date of Birth:</strong> 02-11-2004</p>
-    <p><strong>Nationality:</strong> Indian</p>
-    <p><strong>Gender: </strong>Female</p>
-    <p><strong>Blood Group: </strong>AB+</p>
-    <p><strong>Hobbies:</strong>Reading books,drawing,violin,classical dance,Karate,Swimming,Carnatic Music</p>
-    <p><strong>Area of Interest:</strong>Web Application,</p>
-</section>
-<section id="conatct-info">
-    <h2>Contact Information</h2>
-    <p><strong>Name:</strong>Kavana M R</p>
-    <p><strong>Address:</strong>Puttur,Karnataka-581304</p>
-    <p><strong>Phone:</strong>8904365395</p>
-    <p><strong>Email:</strong> <a href="https://mail.google.com/mail/u/0/#drafts">kavanaravi@02@gmail.com</a></p>
-    <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/kavana-5463a5296?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">linkedin.com/in/Kavana.</a></p>
-    <p><strong>GitHub:</strong> <a href="https://github.com/kavana02-student/portfolio.git" target="_blank"><github Kavana M R="com">
-    <Kavana></Kavana></a></p>
-    <hr>
-    </main>
-    <footer>
-        <p>© 2024 Kavana M R</p>
-    </footer>
-</section>
+  <nav>
+    <div class="wrap">
+      <a href="index.html">Home</a>
+      <a href="bio.html" aria-current="page">Bio-data</a>
+      <a href="resume.html">Resume</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap">
+      <h1>Kavana M R</h1>
+      <p class="role">Computer Science Engineering graduate, learning data analytics and cloud computing.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section id="about">
+      <h2>About me</h2>
+      <div class="card">
+        <p>I am a Computer Science and Engineering graduate. I am now studying data analytics, and I am especially interested in cloud computing. I enjoy turning data into useful insights.</p>
+      </div>
+    </section>
+
+    <section id="personal-information">
+      <h2>Personal information</h2>
+      <div class="card tint-blush">
+        <dl>
+          <dt>Date of birth</dt><dd>2 November 2004</dd>
+          <dt>Nationality</dt><dd>Indian</dd>
+          <dt>Gender</dt><dd>Female</dd>
+          <dt>Blood group</dt><dd>AB+</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section id="education-skills">
+      <h2>Education and skills</h2>
+      <div class="grid">
+        <div class="card tint-lavender">
+          <h3>Education</h3>
+          <p>B.E. in Computer Science and Engineering (completed)</p>
+          <p class="note">Currently doing a data analytics course.</p>
+        </div>
+        <div class="card tint-mint">
+          <h3>Languages</h3>
+          <ul class="chips"><li>Python</li><li>SQL</li><li>HTML</li><li>CSS</li><li>Java Script</li></ul>
+          <h3 style="margin-top:16px;">Data tools</h3>
+          <ul class="chips"><li>Excel</li><li>Power BI</li><li>Tableu</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="interests">
+      <h2>Interests and hobbies</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Area of interest</h3>
+          <ul class="chips"><li>Cloud computing</li><li>AWS</li><li>Data analytics</li></ul>
+        </div>
+        <div class="card">
+          <h3>Hobbies</h3>
+          <ul class="chips"><li>Drawing</li><li>Violin</li><li>Carnatic music</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact information</h2>
+      <div class="card tint-blush">
+        <dl>
+          <dt>Address</dt><dd>Puttur, Karnataka, India</dd>
+          <dt>Phone</dt><dd>Add your phone number here</dd>
+          <dt>Email</dt><dd><a href="mailto:youremail@example.com">youremail@example.com</a></dd>
+          <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/your-name">Add your LinkedIn link here</a></dd>
+          <dt>GitHub</dt><dd><a href="https://github.com/kavana02-student">github.com/kavana02-student</a></dd>
+        </dl>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>Kavana R</footer>
 </body>
 </html>
