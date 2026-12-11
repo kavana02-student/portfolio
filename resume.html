@@ -1,95 +1,220 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="js.txt">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kavana M R | Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbf3f6;
+    --ink: #3b2a3f;
+    --muted: #7d6a82;
+    --accent: #b5547a;
+    --lavender: #ebe0f6;
+    --mint: #dcefe6;
+    --blush: #f6dbe6;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Nunito Sans", Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 22px; }
+
+  nav { padding: 20px 0; }
+  nav .wrap { display: flex; gap: 22px; justify-content: flex-end; }
+  nav a { text-decoration: none; font-weight: 600; color: var(--ink); }
+  nav a:hover, nav a[aria-current] { color: var(--accent); }
+
+  .hero { padding: 36px 0 30px; }
+  .hero h1 {
+    font-family: "DM Serif Display", Georgia, serif; font-weight: 400;
+    font-size: clamp(3rem, 10vw, 5.4rem); line-height: 1.02; letter-spacing: -0.01em;
+  }
+  .contact-line { margin-top: 14px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 22px; }
+  .contact-line a { color: var(--muted); }
+  .contact-line a:hover { color: var(--accent); }
+  .btn {
+    display: inline-block; margin-top: 24px; padding: 12px 24px; border-radius: 999px;
+    font-weight: 700; text-decoration: none; background: var(--accent); color: #fff;
+  }
+  .btn:hover { background: #9a4466; }
+
+  section { padding: 14px 0 30px; }
+  h2 { font-family: "DM Serif Display", Georgia, serif; font-weight: 400; font-size: 1.9rem; margin-bottom: 14px; }
+  h3 { font-size: 1.1rem; }
+  .card { background: var(--card); border-radius: 18px; padding: 24px; }
+  .tint-blush { background: var(--blush); }
+  .tint-lavender { background: var(--lavender); }
+  .tint-mint { background: var(--mint); }
+  .stack { display: grid; gap: 16px; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+
+  .row { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
+  .when { color: var(--muted); font-weight: 600; }
+  .sub { color: var(--muted); margin-bottom: 6px; }
+  .card ul.points { margin: 8px 0 0 20px; }
+  .card ul.points li { margin-bottom: 4px; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .chips li { list-style: none; background: rgba(255,255,255,0.8); padding: 5px 13px; border-radius: 999px; font-weight: 600; }
+  .skill-label { font-weight: 700; margin-top: 12px; }
+  .skill-label:first-child { margin-top: 0; }
+
+  footer { padding: 30px 0 50px; color: var(--muted); text-align: center; }
+  @media print { nav, .btn, footer { display: none; } body { background: #fff; } }
+</style>
 </head>
 <body>
-    <header>
-        <h1>My Resume</h1>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="bio.html">Bio-data</a>
-        </nav>
-    </header>
-    <main>
-<section id="education">
-    <h2>Education</h2>
-    <table>
-        <thead>
-            <tr>
-                <th>Degree</th>
-                <th>Institution</th>
-                <th>Location</th>
-                <th>Year</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>BE in Computer Science</td>
-                <td>Vivekanada College Of Engineering And Technology</td>
-                <td>Puttur,Dakshina Kannada</td>
-                <td>2022-2026</td>
-            </tr>
-            <tr>
-                <td>PUC-PCMB</td>
-                <td>Vivekananda pre-University college</td>
-                <td>Puttur,DakshinaKannada</td>
-                <td>2020-2022</td>
-            </tr>
-            <tr>
-                <td>SSLC</td>
-                <td>Vivekananda English Medium High School</td>
-                <td>Tenkila,Puttur,DakshinaKannada</td>
-                <td>2019-2020</td>
-            </tr>
-        </tbody>
-    </table>
-    <hr>
-</section>
-<section id="skills">
-    <h2>Skills</h2>
-    <table>
-        <thead>
-            <tr>
-                <th>Category</th>
-                <th>Skills</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Programming Languages</td>
-                <td>C,C++</td>
-            </tr>
-            <tr>
-                <td>Web Development</td>
-                <td>HTML, CSS, JavaScript</td>
-            </tr>
-            <tr>
-                <td>Tools</td>
-                <td>VS Code,RPA</td>
-            </tr>
-            <tr>
-                <td>Soft Skills</td>
-                <td>Active Listening, Team Collaboration, Communication</td>
-            </tr>
-            <tr>
-                <td>Languages</td>
-                <td>English,Kannada,Hindi</td>
-            </tr>
-        </tbody>
-    </table>
-    <hr>
-</section>
+  <nav>
+    <div class="wrap">
+      <a href="index.html">Home</a>
+      <a href="bio.html">Bio-data</a>
+      <a href="resume.html" aria-current="page">Resume</a>
+    </div>
+  </nav>
 
-        </section>
-    </main>
-    <footer>
-        <p>© 2024 Kavana M R</p>
-    </footer>
+  <header class="hero">
+    <div class="wrap">
+      <h1>Kavana M R</h1>
+      <div class="contact-line">
+        <span>Puttur, Karnataka, India</span>
+        <a href="tel:+918904365395">+91-8904365395</a>
+        <a href="mailto:kavanamr95@gmail.com">kavanamr95@gmail.com</a>
+        <a href="https://linkedin.com/in/kavanamr">linkedin.com/in/kavanamr</a>
+        <a href="https://github.com/kavana02-student">github.com/kavana02-student</a>
+      </div>
+      <a class="btn" href="Kavana_M_R_Resume.pdf" download>Download resume (PDF)</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section id="summary">
+      <h2>Professional summary</h2>
+      <div class="card">
+        <p>Computer Science and Engineering graduate (2026, CGPA 8.13/10) with a strong foundation and hands-on experience building cloud-based applications with Google App Engine and Firebase, AI-powered systems using CNN and YOLO, and a security-focused tool during an industry internship. A quick learner who takes ownership of features from start to finish, seeking a Developer Intern role to contribute to real-world product development.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical skills</h2>
+      <div class="grid">
+        <div class="card tint-mint">
+          <p class="skill-label">Programming languages</p>
+          <ul class="chips"><li>Python</li><li>C++</li><li>PHP</li><li>JavaScript</li><li>SQL</li></ul>
+          <p class="skill-label">Web technologies</p>
+          <ul class="chips"><li>HTML</li><li>CSS</li></ul>
+          <p class="skill-label">Databases</p>
+          <ul class="chips"><li>MySQL</li><li>RDBMS concepts</li></ul>
+        </div>
+        <div class="card tint-lavender">
+          <p class="skill-label">Cloud and backend</p>
+          <ul class="chips"><li>Google App Engine</li><li>Firebase Authentication</li><li>Google Cloud Storage</li><li>AWS fundamentals</li><li>Azure fundamentals</li></ul>
+          <p class="skill-label">AI and machine learning</p>
+          <ul class="chips"><li>CNN</li><li>ResNet50</li><li>YOLO</li><li>Computer Vision</li></ul>
+          <p class="skill-label">Tools and systems</p>
+          <ul class="chips"><li>Git and GitHub</li><li>Linux</li><li>Computer Networks</li><li>DevOps fundamentals</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="stack">
+        <div class="card">
+          <h3>Student Admission Portal</h3>
+          <p class="sub">Python, Google App Engine, Firebase, Google Cloud Storage</p>
+          <ul class="points">
+            <li>Developed and deployed a cloud-based student admission system on Google App Engine.</li>
+            <li>Implemented secure user login and authorization using Firebase Authentication.</li>
+            <li>Used Google Cloud Storage to store and manage application data.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Smart Pool Monitoring System</h3>
+          <p class="sub">Python, YOLO, Computer Vision</p>
+          <ul class="points">
+            <li>Built a real-time object detection system to identify drowning incidents.</li>
+            <li>Fine-tuned a pretrained YOLO model on a custom dataset.</li>
+            <li>Designed an alert mechanism for real-time safety monitoring.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Fruit Fungi Identification</h3>
+          <p class="sub">Python, CNN, ResNet50</p>
+          <ul class="points">
+            <li>Trained a ResNet50-based CNN model to identify fungal diseases in fruits.</li>
+            <li>Achieved over 80% accuracy across multiple fruit categories.</li>
+            <li>Handled the full pipeline: dataset preparation, model training and prediction.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="internship">
+      <h2>Internship experience</h2>
+      <div class="card tint-blush">
+        <div class="row"><h3>Cyber Security and Ethical Hacking Intern</h3><span class="when">Feb 2026 – May 2026</span></div>
+        <p class="sub">SuprMentr Technologies Pvt Ltd, in partnership with VTU, Belagavi</p>
+        <ul class="points">
+          <li>Developed the Phishing Awareness Tool, an application that detects phishing emails and alerts users.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="stack">
+        <div class="card">
+          <div class="row"><h3>B.E. in Computer Science and Engineering</h3><span class="when">2022 – 2026</span></div>
+          <p class="sub">Vivekananda College of Engineering and Technology, Puttur. CGPA: 8.13 / 10</p>
+        </div>
+        <div class="card">
+          <div class="row"><h3>Pre-University (12th)</h3><span class="when">2020 – 2022</span></div>
+          <p class="sub">Vivekananda PU College, Puttur. 78.16%</p>
+        </div>
+        <div class="card">
+          <div class="row"><h3>SSLC (10th)</h3><span class="when">2020</span></div>
+          <p class="sub">Vivekananda English Medium School, Puttur. 88.16%</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <h2>Certifications and workshops</h2>
+      <div class="card tint-lavender">
+        <ul class="points">
+          <li>Data Analytics and AI, Tap Academy (ongoing)</li>
+          <li>Cloud Computing Foundations and AWS for Beginners, Great Learning</li>
+          <li>UI/UX for Beginners, Great Learning</li>
+          <li>Workshop: Robotic Process Automation (RPA)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="achievements">
+      <h2>Achievements</h2>
+      <div class="card tint-mint">
+        <ul class="points">
+          <li>Rajya Puraskar (2019), awarded by the Governor of Karnataka through Bharat Scouts and Guides.</li>
+          <li>Golden Heart Award (2018), national-level art competition, Rangotsav Celebration Organization, Mumbai.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="soft-skills">
+      <h2>Soft skills</h2>
+      <div class="card">
+        <ul class="chips" style="margin-top:0;"><li>Teamwork</li><li>Problem solving</li><li>Time management</li><li>Adaptability</li><li>Communication</li></ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>Kavana M R</footer>
 </body>
 </html>
-#####reume.html
