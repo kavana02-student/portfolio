@@ -1,29 +1,133 @@
-</html>
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kavana M R- Portfolio</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kavana R | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbf3f6;
+    --ink: #3b2a3f;
+    --muted: #7d6a82;
+    --accent: #b5547a;
+    --lavender: #ebe0f6;
+    --mint: #dcefe6;
+    --blush: #f6dbe6;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Nunito Sans", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+  }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 22px; }
+
+  nav { padding: 20px 0; }
+  nav .wrap { display: flex; gap: 22px; justify-content: flex-end; }
+  nav a { text-decoration: none; font-weight: 600; color: var(--ink); }
+  nav a:hover, nav a[aria-current] { color: var(--accent); }
+
+  .hero { padding: 50px 0 40px; }
+  .hero h1 {
+    font-family: "DM Serif Display", Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(3.2rem, 11vw, 6.4rem);
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+  }
+  .hero p.role { font-size: 1.3rem; margin-top: 16px; color: var(--muted); max-width: 36ch; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .btn {
+    display: inline-block; padding: 12px 24px; border-radius: 999px;
+    font-weight: 700; text-decoration: none;
+  }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.primary:hover { background: #9a4466; }
+  .btn.secondary { background: var(--lavender); color: var(--ink); }
+  .btn.secondary:hover { background: #dccdee; }
+
+  section { padding: 14px 0 34px; }
+  h2 {
+    font-family: "DM Serif Display", Georgia, serif;
+    font-weight: 400;
+    font-size: 1.9rem;
+    margin-bottom: 14px;
+  }
+  h3 { font-size: 1.05rem; margin-bottom: 4px; }
+  .card { background: var(--card); border-radius: 18px; padding: 26px; }
+  .tint-blush { background: var(--blush); }
+  .tint-lavender { background: var(--lavender); }
+  .tint-mint { background: var(--mint); }
+  .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .chips li {
+    list-style: none; background: rgba(255,255,255,0.8);
+    padding: 6px 14px; border-radius: 999px; font-weight: 600;
+  }
+  .note { color: var(--muted); }
+  footer { padding: 30px 0 50px; color: var(--muted); text-align: center; }
+</style>
 </head>
 <body>
-    <header>
-        <h1>Welcome to my Portfolio!!</h1>
-        <h2>Kavana M R </h2>
-        <nav>
-            <a href="resume.html">Resume</a>
-            <a href="bio.html">Bio-data</a>
-        </nav>
-    </header>
-    <main>
-        <p><img src="C:\Users\Kavya\Desktop\project\WhatsApp Image 2024-12-10 at 15.27.00_d15cc795.jpg" alt="Kavana M R" class="profile-image">
-            <p>Hello! I am Kavana M R, an enthusiastic engineering student currently in third year.I am passionate about technology and dedicated to building a strong foundation in my field.</p>
-        </section>
-    </main>
-    <footer>
-        <p>© 2024 Kavana M R</p>
-    </footer>
+  <nav>
+    <div class="wrap">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="bio.html">Bio-data</a>
+      <a href="resume.html">Resume</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap">
+      <h1>Hi, I’m Kavana</h1>
+      <p class="role">Computer Science & Engineering graduate. </p>
+      <div class="buttons">
+        <a class="btn primary" href="resume.html">View my resume</a>
+        <a class="btn secondary" href="bio.html">Read my bio-data</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section id="about">
+      <h2>About me</h2>
+      <div class="card">
+        <p>I enjoy turning data into useful answers and building simple web applications. I am especially interested in cloud computing with AWS, and I am always learning something new.</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>What I work with</h2>
+      <div class="grid">
+        <div class="card tint-mint">
+          <h3>Languages</h3>
+          <ul class="chips"><li>Python</li><li>SQL</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+        </div>
+        <div class="card tint-lavender">
+          <h3>Tools and technologies</h3>
+          <ul class="chips"><li>Data analytics</li><li>Excel</li><li>Power BI</li><li>Tableau</li><li>AWS</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="card tint-blush">
+        <h3>Coming soon</h3>
+        <p class="note">My projects will appear here. You can see my code on <a href="https://github.com/kavana02-student">GitHub</a>.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>Kavana M R</footer>
 </body>
 </html>
